@@ -19,6 +19,10 @@ function clearResult() {
   inputFieldEl.value = "";
 }
 
+/**
+ * Calculates the expression currently entered in the calculator.
+ * Updates the input field with the result.
+ */
 function calculateResult() {
   inputFieldEl.value = eval(inputFieldEl.value);
 }
